@@ -18,6 +18,9 @@
       devShells.${system}.default = pkgs.mkShell {
         buildInputs = with pkgs; [
           lean4
+          haskell-language-server
+          hlint
+          ghc
         ];
       };
     };
